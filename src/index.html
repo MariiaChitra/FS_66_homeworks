@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Homework</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1>CSS Selectors Homework</h1>
+
+    <!-- 1. Descendant selector -->
+    <section>
+        <h2>1. Descendant Selector</h2>
+
+        <div>
+            <p>This paragraph is inside a div.</p>
+
+            <article>
+                <p>This paragraph is deeply nested inside the div.</p>
+            </article>
+        </div>
+
+        <p>This paragraph is outside the div.</p>
+    </section>
+
+    <hr>
+
+    <!-- 2. General sibling selector -->
+    <section>
+        <h2>2. General Sibling Selector</h2>
+
+        <h3>Main Heading</h3>
+
+        <p>First paragraph after h3.</p>
+
+        <div>Some content inside a div.</div>
+
+        <p>Second paragraph after h3.</p>
+
+        <p>Third paragraph after h3.</p>
+    </section>
+
+    <hr>
+
+    <!-- 3. Attribute selector -->
+    <section>
+        <h2>3. Attribute Selector</h2>
+
+        <img src="../images/nature.jpg" alt="Nature">
+        <img src="../images/coffe-cup.png" alt="Coffee Cup">
+    </section>
+
+    <hr>
+
+    <!-- 4. Element with class -->
+    <section>
+        <h2>4. Button with Class</h2>
+
+        <button class="btn-primary-y">Yes</button>
+
+        <button class="btn-primary-n">No</button>
+    </section>
+
+    <hr>
+
+    <!-- 5. General sibling selector -->
+    <section>
+        <h2>5. Checkbox and Delete Buttons</h2>
+        <label>
+            <input type="checkbox" class="checkbox-trigger">
+        </label>
+        <button>Edit</button>
+
+        <button class="btn-delete">Delete File</button>
+
+        <button class="btn-delete">Delete Folder</button>
+
+        <button>Download</button>
+    </section>
+
+</div>
+</body>
+
+</html>
