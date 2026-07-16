@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking Form</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<form action="https://www.google.com/search" method="get">
+
+    <div class="banner">
+        <img src="../images/travel.jpeg" alt="Travel">
+    </div>
+    <fieldset>
+        <h1>🌴 Book Your Dream Vacation 🌴</h1>
+        <legend>Personal Information</legend>
+
+        <p>
+            <label for="firstName">First Name*</label>
+            <input type="text" id="firstName" name="firstName" placeholder="John" required>
+        </p>
+
+        <p>
+            <label for="lastName">Last Name*</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Smith" required>
+        </p>
+
+        <p>
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" placeholder="john@email.com" required>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number*</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 555 123 4567" required>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Trip Information</legend>
+
+        <p>
+            <label for="departure">Departure City</label>
+            <input type="text" id="departure" name="departure" placeholder="New York" required>
+        </p>
+
+        <p>
+            <label for="destination">Destination</label>
+            <input type="text" id="destination" name="destination" placeholder="Paris" required>
+        </p>
+
+        <p>
+            <label for="departureDate">Departure Date</label>
+            <input type="date" id="departureDate" name="departureDate" required>
+        </p>
+
+        <p>
+            <label for="returnDate">Return Date</label>
+            <input type="date" id="returnDate" name="returnDate">
+        </p>
+
+        <p>
+            <label for="travelers">Number of Travelers</label>
+            <input type="number" id="travelers" name="travelers" min="1" max="10" value="1">
+        </p>
+
+        <p>
+            <label for="class">Travel Class</label>
+            <select id="class" name="class">
+                <option>Economy</option>
+                <option>Premium Economy</option>
+                <option>Business</option>
+                <option>First Class</option>
+            </select>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Additional Services</legend>
+
+        <p>
+            <label>
+                <input type="checkbox" name="meal">
+                Special Meal
+            </label>
+
+            <label>
+                <input type="checkbox" name="luggage">
+                Extra Luggage
+            </label>
+
+            <label>
+                <input type="checkbox" name="insurance">
+                Travel Insurance
+            </label>
+        </p>
+
+        <p>
+            <label>Seat Preference:</label>
+
+            <label>
+                <input type="radio" name="seat" value="window">
+                Window
+            </label>
+
+            <label>
+                <input type="radio" name="seat" value="aisle">
+                Aisle
+            </label>
+
+            <label>
+                <input type="radio" name="seat" value="middle">
+                Middle
+            </label>
+        </p>
+
+        <p>
+            <label for="comments">Special Requests</label><br>
+
+            <textarea
+                    id="comments"
+                    name="comments"
+                    rows="5"
+                    maxlength="300"
+                    placeholder="Write your requests here..."></textarea>
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Search travel</legend>
+        <label for="query">Where would you like to go:</label>
+        <input type="text" id="query" name="q">
+    </fieldset>
+    <p class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </p>
+
+</form>
+</body>
+</html>
